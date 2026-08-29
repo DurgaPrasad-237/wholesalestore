@@ -1,0 +1,64 @@
+@import url('https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,600;9..144,700&family=Space+Grotesk:wght@400;500;600;700&family=IBM+Plex+Mono:wght@400;500;600&display=swap');
+@import "tailwindcss";
+
+@theme {
+  /* ---- Palette: "Ledger & Pallet" ---- */
+  --color-ink-950: #14181f;
+  --color-ink-900: #1b212b;
+  --color-ink-800: #262e3b;
+  --color-ink-700: #333d4d;
+  --color-ink-600: #4a5568;
+
+  --color-paper: #f4f1ea;
+  --color-paper-dim: #eae5da;
+  --color-paper-line: #ddd6c5;
+
+  --color-rust-600: #b5502f;
+  --color-rust-500: #c96a41;
+  --color-rust-100: #f3ddcd;
+
+  --color-indigo-600: #3c5a7a;
+  --color-indigo-500: #4d7098;
+  --color-indigo-100: #dbe6ee;
+
+  --color-moss-600: #4f7a52;
+  --color-moss-100: #dde9dc;
+
+  --color-clay-600: #a24c42;
+  --color-clay-100: #f2dcd9;
+
+  --font-display: 'Fraunces', serif;
+  --font-sans: 'Space Grotesk', sans-serif;
+  --font-mono: 'IBM Plex Mono', monospace;
+}
+
+html {
+  font-family: var(--font-sans);
+}
+
+body {
+  background-color: var(--color-paper);
+  color: var(--color-ink-900);
+}
+
+/* Crate-slat divider used as a signature structural motif */
+.slat-divider {
+  background-image: repeating-linear-gradient(
+    90deg,
+    var(--color-paper-line),
+    var(--color-paper-line) 6px,
+    transparent 6px,
+    transparent 12px
+  );
+  height: 2px;
+}
+
+::selection {
+  background: var(--color-rust-100);
+}
+
+/* thin scrollbars to match the utilitarian feel */
+* {
+  scrollbar-width: thin;
+  scrollbar-color: var(--color-ink-600) transparent;
+}
